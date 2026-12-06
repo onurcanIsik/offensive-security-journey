@@ -3,6 +3,7 @@
 Commands I use most while learning pentesting.
 
 ## Navigation
+
 ```bash
 pwd                   # print current directory
 ls -la                # list all files (incl. hidden) with details
@@ -12,6 +13,7 @@ cd ~                  # go to home
 ```
 
 ## Files
+
 ```bash
 cat <file>            # print file content
 less <file>           # view file page by page (q to quit)
@@ -24,6 +26,7 @@ rm -r <dir>           # delete directory
 ```
 
 ## Search
+
 ```bash
 grep "text" <file>    # find text in a file
 grep -r "text" <dir>  # search recursively
@@ -32,6 +35,7 @@ find . -type f        # list all files under current dir
 ```
 
 ## Permissions
+
 ```bash
 chmod +x <file>       # make a file executable
 chmod 600 <file>      # owner read/write only
@@ -40,6 +44,7 @@ sudo <cmd>            # run as root
 ```
 
 ## Network / Recon
+
 ```bash
 nmap <ip>             # scan open ports
 nmap -sV <ip>         # scan + service versions
@@ -51,6 +56,7 @@ nc <ip> <port>        # netcat: connect to a port
 ```
 
 ## Processes / System
+
 ```bash
 ps aux                # list running processes
 whoami                # current user
@@ -59,9 +65,17 @@ kill <pid>            # stop a process
 ```
 
 ## Helpful
+
 ```bash
 man <cmd>             # manual for a command
 <cmd> -h              # quick help
 history               # commands I ran before
 clear                 # clear the screen
+```
+
+```bash
+------ 30/11/26 ------
+ls -l -a           # Shows to hidden file and large files
+ps aux             # Shows all processes like a task manager
+kill -9 [PORT]     # Kills the process running on [PORT]
 ```

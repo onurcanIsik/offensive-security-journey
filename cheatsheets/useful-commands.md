@@ -25,3 +25,14 @@ nmap -sV [IP_ADDRESS]  # Show us which port are open and what service is running
 gobuster dir -u [URL] # The command give hidden line and endpoints like /admin /login etc this like journal on website
 gobuster dir -u [URL] -w [wordlist - /usr/share/wordlists/dirb/common.txt] # this is almost same before command but we just gie a wordlist for this command for try this words.
 ```
+
+```bash
+-------- 30/11/26 ---------
+
+nmap -sn [ip]                       # Just give us which device online on this network
+curl -i [URL]                       # Answer title include
+sha256("a")                         # hash a keyword to SHA256
+echo -n altay | base64              # hash a keyword to base64
+echo YWx0YXk= | base64 -d           # decode a base64 text
+echo -n altay | sha256sum           # This command give us SHA256 hash of keyword
+```
